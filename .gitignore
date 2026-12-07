@@ -1,0 +1,5 @@
+/.lake/
+/lake-packages/
+*.log
+.DS_Store
+Thumbs.db
