@@ -7,7 +7,9 @@ All dimension subgroups are integral.
 ## The unrestricted reduction
 
 [`GammaFour/General.lean`](../GammaFour/General.lean) joins three independent
-pieces of the argument.
+pieces of the argument. The theorem
+`dimension_five_le_gamma_four_of_finite` states the conditional reduction
+explicitly; the main theorem applies it to the proved finite-group case.
 
 1. Pass to $Q=G/\gamma_4(G)$. Functoriality sends an element of $D_5(G)$ to
    $D_5(Q)$, and $\gamma_4(Q)=1$.
