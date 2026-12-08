@@ -60,7 +60,7 @@ Ken-Ichi Tahara proved this representation theorem in
 $$
 g\in D_5(G)
 \quad\Longleftrightarrow\quad
-\exists P,\; \operatorname{Admissible}(C,P)\ \land\ w(C,P)=g.
+\exists P,\; \mathrm{Admissible}(C,P)\ \land\ w(C,P)=g.
 $$
 
 Its hypotheses are a finite group, $\gamma_5(G)=1$, and valid cyclic-coordinate
