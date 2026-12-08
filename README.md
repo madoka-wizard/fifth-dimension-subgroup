@@ -15,7 +15,7 @@ This proves the conjectured inclusion and settles
 [Problem 20.84 of the Kourovka Notebook](https://alglog.org/21tkt.pdf#page=155),
 posed by E. Rips.
 
-The proof was found by Maksim Marchenko.
+The proof was found by Max Marchenko.
 
 The project is pinned to Lean and Mathlib **v4.24.0**. Its only external
 Lean dependency is Mathlib.
