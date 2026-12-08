@@ -7,10 +7,13 @@ D_5(G) \subseteq \gamma_4(G)
 $$
 
 for every group. Here the dimension subgroup is defined over the integral
-group ring, and the lower central series uses positive mathematical
-indexing. The proof combines a formalized representation theorem of Tahara,
+group ring. The proof combines a formalized representation theorem of Tahara,
 an integral lifting argument for finite groups, and a reduction from arbitrary
 groups to finite quotients.
+
+This proves the conjectured inclusion and settles
+[Problem 20.84 of the Kourovka Notebook](https://alglog.org/21tkt.pdf#page=155),
+posed by E. Rips.
 
 The proof was found by Maksim Marchenko.
 
@@ -47,6 +50,10 @@ The principal statements below are restated in the compiled file
   needed coordinates and handles the Sylow subgroups internally.
 
 ### Tahara's representation theorem
+
+Ken-Ichi Tahara proved this representation theorem in
+[*The augmentation quotients of group rings and the fifth dimension subgroups*](https://www.sciencedirect.com/science/article/pii/0021869381901113),
+*Journal of Algebra* **71** (1981), no. 1, 141–173, Theorem 6.1.
 
 `Tahara.tahara_theorem C` proves the equivalence
 
@@ -104,36 +111,6 @@ Use `import Tahara` for the representation theorem alone. Focused imports
 such as `GammaFour.General` and `GammaFour.FiniteApproximation` are also
 available. Public library roots do not import the audit commands; the
 default build still runs the audits explicitly.
-
-## Project layout
-
-```text
-Tahara.lean                         public representation-theorem library
-Tahara/GroupRing.lean               integral group ring and augmentation powers
-Tahara/Collector.lean               weighted word collection
-Tahara/CyclicCollector.lean         collection in cyclic lower-central coordinates
-Tahara/I3Basis.lean                 integral basis of the third augmentation power
-Tahara/Phi.lean, PhiMap.lean         the coordinate map
-Tahara/Psi.lean, Presentation.lean   its inverse and the relation presentation
-Tahara/Admissibility.lean           explicit parameter conditions
-Tahara/Recovery.lean, Word.lean     recovery of group words
-Tahara/Main.lean                   Tahara's representation theorem
-Tahara/FiniteSums.lean              shared finite-index calculations
-GammaFour.lean                     public dimension-subgroup library
-GammaFour/MainResults.lean         compiled summary of the principal statements
-GammaFour/IntegerDiagonalization.lean  integral Smith-normal-form input
-GammaFour/MatrixLift.lean           integral lifting witness
-GammaFour/Parity*.lean, EvenLift.lean  the 2-primary correction
-GammaFour/WordCollection.lean       collection of admissible Tahara words
-GammaFour/Main.lean                the finite-group inclusion
-GammaFour/FiniteGeneration.lean    reduction to finitely generated subgroups
-GammaFour/FiniteApproximation.lean finite quotients of nilpotent groups
-GammaFour/General.lean             the unrestricted inclusion
-Tahara/Audit.lean                  representation-theorem axiom audit
-GammaFour/{Audit,GeneralAudit}.lean finite and unrestricted axiom audits
-docs/Proof.md                     mathematical proof map
-docs/Development.md               build and maintenance notes
-```
 
 See the [proof map](docs/Proof.md) for the mathematical dependencies and the
 [development notes](docs/Development.md) for focused checks.
