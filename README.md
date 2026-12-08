@@ -55,19 +55,7 @@ Ken-Ichi Tahara proved this representation theorem in
 [*The augmentation quotients of group rings and the fifth dimension subgroups*](https://www.sciencedirect.com/science/article/pii/0021869381901113),
 *Journal of Algebra* **71** (1981), no. 1, 141–173, Theorem 6.1.
 
-`Tahara.tahara_theorem C` proves the equivalence
-
-$$
-g\in D_5(G)
-\quad\Longleftrightarrow\quad
-\exists P,\; \mathrm{Admissible}(C,P)\ \land\ w(C,P)=g.
-$$
-
-Its hypotheses are a finite group, $\gamma_5(G)=1$, and valid cyclic-coordinate
-data `C : Tahara.CyclicCoordinates G`. The word and the fourteen arithmetic
-conditions are defined in [`Tahara/Specification.lean`](Tahara/Specification.lean).
-The theorem proves both directions. The unrestricted inclusion does not
-require coordinate data from the caller.
+The Lean formalization is [`Tahara.tahara_theorem`](Tahara/Main.lean).
 
 ### Finite approximation
 
