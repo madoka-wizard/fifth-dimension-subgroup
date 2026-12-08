@@ -12,6 +12,8 @@ indexing. The proof combines a formalized representation theorem of Tahara,
 an integral lifting argument for finite groups, and a reduction from arbitrary
 groups to finite quotients.
 
+The proof was found by Maksim Marchenko.
+
 The project is pinned to Lean and Mathlib **v4.24.0**. Its only external
 Lean dependency is Mathlib.
 
