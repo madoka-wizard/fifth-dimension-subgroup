@@ -17,6 +17,9 @@ posed by E. Rips.
 
 The proof was found by Max Marchenko.
 
+Machine-generated companion to the formalization, intended to make the Lean proof
+human-readable: [fifth-dimension-subgroup.pdf](https://github.com/madoka-wizard/fifth-dimension-subgroup/blob/main/paper/fifth-dimension-subgroup.pdf).
+
 The project is pinned to Lean and Mathlib **v4.24.0**. Its only external
 Lean dependency is Mathlib.
 

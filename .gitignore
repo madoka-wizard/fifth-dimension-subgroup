@@ -3,3 +3,7 @@
 *.log
 .DS_Store
 Thumbs.db
+
+/paper/*
+!/paper/fifth-dimension-subgroup.tex
+!/paper/fifth-dimension-subgroup.pdf
